@@ -15,7 +15,7 @@ class Program
         string input = Console.ReadLine();
             if (input?.ToLowerInvariant() == "q")
             {
-                Console.WriteLine("Afslutter programmet!");
+                Console.WriteLine("Afsluttet el program");
                 start = false;
             }
             else if (input?.ToLowerInvariant() == "r")
